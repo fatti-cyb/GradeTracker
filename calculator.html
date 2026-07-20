@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GPA Calculator | GradeTrack</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="index.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        <i class="fa-solid fa-graduation-cap"></i>
+        GradeTrack
+    </div>
+
+    <ul class="nav-links">
+
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="courses.html">Courses</a></li>
+
+        <li><a href="calculator.html">Calculator</a></li>
+
+        <li><a href="history.html">History</a></li>
+
+        <li><a href="about.html">About</a></li>
+
+    </ul>
+
+</nav>
+
+<section class="calculator">
+
+    <h1>GPA Calculator</h1>
+
+    <div class="gpa-card">
+
+        <h2>Current GPA</h2>
+
+        <h1 id="gpa">0.00</h1>
+
+        <p>
+            Total Credit Units:
+            <span id="totalUnits">0</span>
+        </p>
+
+        <p>
+            Total Quality Points:
+            <span id="qualityPoints">0</span>
+        </p>
+
+        <button id="calculateBtn" class="btn">
+            <i class="fa-solid fa-calculator"></i>
+            Calculate GPA
+        </button>
+
+    </div>
+    <div class="gpa-summary">
+
+    <div class="summary-card">
+        <h3>First Semester GPA</h3>
+        <h2 id="firstGPA">0.00</h2>
+    </div>
+
+    <div class="summary-card">
+        <h3>Second Semester GPA</h3>
+        <h2 id="secondGPA">0.00</h2>
+    </div>
+
+    <div class="summary-card">
+        <h3>Overall CGPA</h3>
+        <h2 id="cgpa">0.00</h2>
+    </div>
+
+</div>
+
+</section>
+
+<script src="calculator.js"></script>
+
+</body>
+
+</html>

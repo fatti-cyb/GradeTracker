@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Courses | GradeTrack</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="index.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        <i class="fa-solid fa-graduation-cap"></i>
+        GradeTrack
+    </div>
+
+    <ul class="nav-links">
+
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="courses.html">Courses</a></li>
+
+        <li><a href="calculator.html">Calculator</a></li>
+
+        <li><a href="history.html">History</a></li>
+
+        <li><a href="about.html">About</a></li>
+
+    </ul>
+
+</nav>
+
+<section class="course-form">
+
+<h1>Add New Course</h1>
+
+<form id="courseForm">
+
+<input
+type="text"
+id="courseCode"
+placeholder="Course Code"
+required>
+
+<input
+type="text"
+id="courseTitle"
+placeholder="Course Title"
+required>
+
+<input
+type="number"
+id="creditUnit"
+placeholder="Credit Unit"
+required>
+
+<select id="semester" required>
+
+    <option value="">Select Semester</option>
+
+    <option value="First Semester">First Semester</option>
+
+    <option value="Second Semester">Second Semester</option>
+
+</select>
+
+<select id="grade" required>
+
+<option value="">Select Grade</option>
+
+<option value="5">A</option>
+
+<option value="4">B</option>
+
+<option value="3">C</option>
+
+<option value="2">D</option>
+
+<option value="1">E</option>
+
+<option value="0">F</option>
+
+</select>
+
+<button type="submit" class="btn" id="submitBtn">
+
+<i class="fa-solid fa-plus"></i>
+
+Add Course
+
+</button>
+
+</form>
+
+</section>
+
+<section class="recent">
+
+<h2>Course List</h2>
+<div class="search-box">
+
+    <i class="fa-solid fa-magnifying-glass"></i>
+
+    <input
+        type="text"
+        id="searchCourse"
+        placeholder="Search by course code or title...">
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Code</th>
+
+<th>Title</th>
+
+<th>Unit</th>
+
+<th>Semester</th>
+
+<th>Grade</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="courseTable">
+
+</tbody>
+
+</table>
+
+</section>
+
+<script src="index.js"></script>
+
+</body>
+
+</html>
