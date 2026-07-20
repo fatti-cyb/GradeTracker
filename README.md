@@ -41,34 +41,6 @@ GradeTracker/
 │── README.md
 
 
-## Running the Project
-
-### Run locally
-
-Open index.html with Live Server in VS Code.
-
-### Run with Docker
-
-Build the image:
-
-bash
-docker build -t gradetracker .
-
-
-Run the container:
-
-bash
-docker run -d -p 8080:80 gradetracker
-
-
-Open:
-
-
-http://localhost:8080
-
-
 ## Author
 
 *Akudung Fatti Emmanuel*
-
-GitHub: https://github.com/fatti-cyb
